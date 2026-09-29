@@ -21,8 +21,8 @@ This document contains the workflow for updating the collection resource record 
         * Level of Description: *File*
             * Should match the other Archival Objects 
         * Publish? Yes
-        * Date: creation date 
-            * Begin and end dates not needed here 
+        * Date: creation date (years)
+            * Begin and end years in Type field
         * Extent in GB 
         * Instances 
     * Instances field: 
